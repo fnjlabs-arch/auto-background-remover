@@ -1,4 +1,6 @@
-<h1 align="center">Android Background Remover Library</h1>
+<h1 align="center">CutOut</h1>
+
+<p align="center"><i>Android background remover library — fast, offline AI background removal. Powered by SadSha.</i></p>
 
 ## ✨ Android Background Remover Library – Fast, Offline AI Background Removal
 
@@ -46,7 +48,7 @@ Add the dependency
 
 ```groovy
 dependencies {
-    implementation 'com.github.GhayasAhmad:auto-background-remover:1.0.7'
+    implementation 'com.github.fnjlabs-arch:auto-background-remover:1.0.7'
 }
 ```
 

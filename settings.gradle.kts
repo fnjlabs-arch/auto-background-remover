@@ -14,6 +14,6 @@ dependencyResolutionManagement {
         maven { url = uri("https://jitpack.io") }
     }
 }
-rootProject.name = "BackgroundRemoverLibrary"
+rootProject.name = "CutOut"
 include(":app")
 include(":autobackgroundremover")

@@ -47,7 +47,7 @@ afterEvaluate {
         publications {
             register<MavenPublication>("release") {
                 from(components["release"])
-                groupId = "com.github.GhayasAhmad"
+                groupId = "com.github.fnjlabs-arch"
                 artifactId = "auto-background-remover"
                 version = "1.0.7"
             }
